@@ -1,0 +1,32 @@
+PASS grade 100=A
+PASS grade 90=A
+PASS grade 89.5=B
+PASS grade 80=B
+PASS grade 79.9=C
+PASS grade 60=D
+PASS grade 59.99=F
+PASS grade 0=F
+PASS grade B
+PASS Pass
+PASS 3 credits
+PASS Fail
+PASS credits removed
+PASS credits restored
+PASS unique result
+PASS score>100
+PASS dup registration
+PASS prereq blocks
+PASS blocked not audited
+PASS student1 may register
+PASS unknown course
+PASS insert audited
+PASS delete audited
+PASS gpa 4
+PASS gpa null
+PASS 1 warning idempotent
+PASS 3 warnings
+PASS suspended
+PASS audited once
+PASS suspended blocked first
+------------------------------
+Passed: 30   Failed: 0
