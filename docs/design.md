@@ -34,5 +34,5 @@ erDiagram
 - Functions never change data, so they work inside `SELECT`.
 - Triggers do the bookkeeping (grade, credits, audit), so no caller can forget it.
 - Procedures commit their own work and can be run repeatedly.
-- Passing exam results are not deleted from the demo because `USER2` has no `DELETE` right. The seed script (owner) resets the data.
+- The demo runs as `USER2`, which has no `DELETE` right. The seed script (run by the owner) resets the data.
 - Lab limits: passwords are lab defaults, and the scripts drop and recreate the lab users.
